@@ -1,0 +1,5 @@
+# Current GitHub Pages robots.txt; update Sitemap URL only after configuring a custom subdomain CNAME
+User-agent: *
+Allow: /
+
+Sitemap: https://kareemelbalshe.github.io/kareemelbalshe/sitemap.xml
